@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo"><img src="images/ghiras.png"></div>
+  <ul class="menu">
+    <li><a href="store.html">المتجر</a></li>
+    <li><a href="students.html">المبدعين</a></li>
+    <li><a href="teachers.html">المعلمات</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h1>🌱 غراس</h1>
+  <p>جودة التعليم و قمة التميز</p>
+  <div class="buttons">
+    <a href="store.html">تصفح المتجر</a>
+  </div>
+</section>
+
+</body>
+</html>

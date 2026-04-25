@@ -1,0 +1,6 @@
+<input id="email">
+<input id="password" type="password">
+<button onclick="login()">دخول</button>
+
+<script src="firebase.js"></script>
+<script src="login.js"></script>

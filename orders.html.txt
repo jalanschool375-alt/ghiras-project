@@ -1,0 +1,5 @@
+<h2>الطلبات</h2>
+<div id="orders"></div>
+
+<script src="firebase.js"></script>
+<script src="orders.js"></script>
